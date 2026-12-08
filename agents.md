@@ -21,6 +21,7 @@ This repository is a Home Assistant custom integration. Main codebase lives unde
 
 ## Workflow
 
+- The root `.python-version` selects Python for local tooling and GitHub Actions.
 - Python deps defined in `pyproject.toml`, locked in `uv.lock`; manage env with `uv`.
 - CI (`lint.yml`, `validate.yml`) installs uv via `astral-sh/setup-uv` and runs tools with `uv run`.
 - Use `scripts/bootstrap` for fresh setup (installs uv via pipx if missing, syncs deps, installs pre-commit).
